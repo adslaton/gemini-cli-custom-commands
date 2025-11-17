@@ -1,0 +1,2 @@
+description = "Orchestrate multiple Gemini instances for collaborative analysis."
+prompt = "!python3 /Users/adslaton/.gemini/scripts/collaborate.py {{args}}"
