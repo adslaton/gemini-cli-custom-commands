@@ -41,9 +41,18 @@ To install and use these custom commands, follow these steps:
         mkdir -p ~/.gemini/commands
         cp commands/gemini-collab.toml ~/.gemini/commands/
         ```
+        Also, copy the `collaborate.py` script to the user-level Gemini scripts directory:
+        ```bash
+        mkdir -p ~/.gemini/scripts
+        cp scripts/collaborate.py ~/.gemini/scripts/
+        ```
 
 3.  **Usage:**
     Once installed, you can invoke the command within the Gemini CLI by typing:
     ```
     /gemini-collab
     ```
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
